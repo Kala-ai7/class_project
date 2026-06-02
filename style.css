@@ -1,0 +1,556 @@
+/* Основные стили */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    line-height: 1.6;
+    color: #333;
+    background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+    min-height: 100vh;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* Шапка */
+header {
+    background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+    color: white;
+    padding: 1rem 0;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.logo-container {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.logo {
+    height: 70px;
+    width: 70px;
+    border-radius: 50%;
+    border: 3px solid white;
+    padding: 5px;
+    background: white;
+}
+
+.header-text h1 {
+    font-size: 1.8rem;
+    font-weight: 700;
+    margin-bottom: 5px;
+    color: #fff;
+}
+
+.header-subtitle {
+    font-size: 1.2rem;
+    font-weight: 400;
+    color: #c3cfe2;
+}
+
+/* Основной контент */
+main {
+    padding: 2.5rem 0;
+    min-height: calc(100vh - 120px);
+}
+
+/* Секции */
+.active-section {
+    display: block;
+}
+
+.hidden-section {
+    display: none;
+}
+
+/* Заголовки секций - только внутри main */
+main h2 {
+    color: #1e3c72;
+    margin-bottom: 2rem;
+    font-size: 1.8rem;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+main h2 i {
+    color: #2a5298;
+}
+
+/* Контейнеры классов */
+.class-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 2rem;
+    margin-top: 1rem;
+}
+
+.class-card {
+    background: white;
+    border-radius: 15px;
+    padding: 2rem;
+    text-align: center;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+    border: 2px solid transparent;
+}
+
+.class-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 12px 20px rgba(0,0,0,0.15);
+    border-color: #2a5298;
+}
+
+.class-icon {
+    font-size: 3rem;
+    color: #2a5298;
+    margin-bottom: 1rem;
+}
+
+.class-card h3 {
+    color: #1e3c72;
+    margin-bottom: 0.5rem;
+    font-size: 1.5rem;
+}
+
+.class-card p {
+    color: #666;
+    font-size: 0.9rem;
+}
+
+/* Список учеников */
+.students-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+    gap: 1.5rem;
+    margin-top: 1.5rem;
+}
+
+.student-card {
+    background: white;
+    border-radius: 12px;
+    padding: 1.5rem;
+    display: flex;
+    align-items: center;
+    gap: 1.2rem;
+    cursor: pointer;
+    transition: all 0.3s;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.08);
+    border-left: 4px solid #2a5298;
+}
+
+.student-card:hover {
+    background: #f0f7ff;
+    transform: translateX(8px);
+    box-shadow: 0 8px 16px rgba(0,0,0,0.12);
+}
+
+.student-avatar {
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    overflow: hidden;
+    border: 3px solid #2a5298;
+    flex-shrink: 0;
+}
+
+.student-avatar img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.student-info {
+    flex: 1;
+}
+
+.student-info h3 {
+    color: #1e3c72;
+    margin-bottom: 0.5rem;
+    font-size: 1.2rem;
+}
+
+.student-info p {
+    color: #666;
+    font-size: 0.9rem;
+}
+
+.student-number {
+    background: #2a5298;
+    color: white;
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    font-size: 0.9rem;
+    flex-shrink: 0;
+}
+
+/* Кнопки назад */
+.back-btn {
+    background: #2a5298;
+    color: white;
+    border: none;
+    padding: 0.8rem 1.5rem;
+    border-radius: 8px;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    margin-bottom: 2rem;
+    transition: all 0.3s;
+    font-size: 1rem;
+    font-weight: 500;
+}
+
+.back-btn:hover {
+    background: #1e3c72;
+    transform: translateX(-5px);
+}
+
+/* Профиль ученика */
+.profile-header {
+    background: white;
+    border-radius: 15px;
+    padding: 2.5rem;
+    display: flex;
+    align-items: center;
+    gap: 3rem;
+    margin-bottom: 2rem;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+}
+
+.profile-photo-container {
+    flex-shrink: 0;
+}
+
+.profile-photo {
+    width: 180px;
+    height: 180px;
+    border-radius: 15px;
+    object-fit: cover;
+    border: 5px solid #2a5298;
+    box-shadow: 0 8px 16px rgba(30, 60, 114, 0.2);
+}
+
+.profile-info {
+    flex: 1;
+}
+
+#profile-title {
+    color: #1e3c72;
+    font-size: 2.5rem;
+    margin-bottom: 1.5rem;
+    line-height: 1.2;
+}
+
+.basic-info {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2rem;
+}
+
+.info-item {
+    display: flex;
+    align-items: center;
+    gap: 0.8rem;
+    color: #555;
+    font-size: 1.1rem;
+}
+
+.info-item i {
+    color: #2a5298;
+    font-size: 1.2rem;
+}
+
+.info-item strong {
+    color: #1e3c72;
+    margin-left: 5px;
+}
+
+/* Разделы профиля */
+.profile-sections {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.profile-section {
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+.section-header {
+    background: linear-gradient(135deg, #2a5298 0%, #1e3c72 100%);
+    padding: 1.2rem 1.5rem;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.section-header:hover {
+    background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+}
+
+.section-header h3 {
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-size: 1.2rem;
+    margin: 0;
+}
+
+.section-header h3 i:first-child {
+    margin-right: 10px;
+}
+
+.section-header .arrow {
+    transition: transform 0.3s;
+}
+
+.section-content {
+    padding: 1.5rem;
+    max-height: 500px;
+    overflow-y: auto;
+    display: block;
+}
+
+/* Стили для тестов */
+.tests-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 1.5rem;
+}
+
+.test-card {
+    background: #f8f9fa;
+    border-radius: 10px;
+    padding: 1.5rem;
+    text-align: center;
+    border-left: 4px solid #2a5298;
+}
+
+.test-card h4 {
+    color: #1e3c72;
+    margin-bottom: 1rem;
+    font-size: 1.1rem;
+}
+
+.test-score {
+    font-size: 2.5rem;
+    font-weight: bold;
+    color: #2a5298;
+    margin-bottom: 0.5rem;
+}
+
+.test-badge {
+    display: inline-block;
+    background: #ffd700;
+    color: #333;
+    padding: 0.3rem 0.8rem;
+    border-radius: 20px;
+    font-size: 0.8rem;
+    font-weight: bold;
+    margin-top: 0.5rem;
+}
+
+/* Сетка успеваемости */
+.performance-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 1rem;
+}
+
+.term-card {
+    background: #f8f9fa;
+    padding: 1.2rem;
+    border-radius: 10px;
+    text-align: center;
+    border-top: 4px solid #2a5298;
+}
+
+.term-card h4 {
+    color: #666;
+    margin-bottom: 0.8rem;
+    font-size: 0.9rem;
+}
+
+.term-card .grade {
+    font-size: 1.8rem;
+    font-weight: bold;
+    color: #1e3c72;
+}
+
+/* Карточки достижений */
+.achievement-card {
+    display: flex;
+    align-items: center;
+    gap: 1.2rem;
+    padding: 1.2rem;
+    background: #f8f9fa;
+    border-radius: 10px;
+    margin-bottom: 1rem;
+    border-left: 4px solid #2a5298;
+}
+
+.achievement-icon {
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: 1.3rem;
+    flex-shrink: 0;
+}
+
+.achievement-icon.gold {
+    background: linear-gradient(135deg, #FFD700, #FFA500);
+}
+
+.achievement-icon.silver {
+    background: linear-gradient(135deg, #C0C0C0, #A9A9A9);
+}
+
+.achievement-icon.bronze {
+    background: linear-gradient(135deg, #CD7F32, #8B4513);
+}
+
+.achievement-details h4 {
+    color: #1e3c72;
+    margin-bottom: 0.3rem;
+    font-size: 1.1rem;
+}
+
+.achievement-details p {
+    color: #666;
+    font-size: 0.9rem;
+}
+
+/* Карточки кружков и спорта */
+.clubs-list, .sports-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+.club-card, .sport-card {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.8rem;
+    background: #e8f4ff;
+    padding: 0.8rem 1.5rem;
+    border-radius: 25px;
+    color: #1e3c72;
+    font-weight: 500;
+}
+
+.club-card i, .sport-card i {
+    color: #2a5298;
+}
+
+/* Сообщения об отсутствии данных */
+.no-data {
+    text-align: center;
+    color: #666;
+    padding: 2rem;
+    font-style: italic;
+}
+
+/* Подвал */
+footer {
+    background: #1e3c72;
+    color: white;
+    padding: 1.5rem 0;
+    margin-top: 3rem;
+    text-align: center;
+}
+
+footer .container {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+footer p {
+    margin: 0;
+    font-size: 0.9rem;
+    opacity: 0.9;
+}
+
+/* Адаптивность */
+@media (max-width: 768px) {
+    .logo-container {
+        flex-direction: column;
+        text-align: center;
+        gap: 10px;
+    }
+    
+    .logo {
+        height: 60px;
+        width: 60px;
+    }
+    
+    .header-text h1 {
+        font-size: 1.4rem;
+    }
+    
+    .header-text h2 {
+        font-size: 1rem;
+    }
+    
+    .class-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .students-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .profile-header {
+        flex-direction: column;
+        text-align: center;
+        gap: 1.5rem;
+        padding: 1.5rem;
+    }
+    
+    .profile-photo {
+        width: 150px;
+        height: 150px;
+    }
+    
+    #profile-title {
+        font-size: 1.8rem;
+    }
+    
+    .basic-info {
+        flex-direction: column;
+        gap: 1rem;
+        align-items: center;
+    }
+    
+    .tests-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .section-header h3 {
+        font-size: 1rem;
+    }
+}
